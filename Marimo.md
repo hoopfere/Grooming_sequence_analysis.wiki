@@ -4,3 +4,8 @@ If you're interested in adding new Marimo tools to this repository, check out fl
 
 ## Why use Marimo?
 - Automatically updating cells: when a cell is run, it automatically runs all of the cells on which it depends, avoiding the classic Jupyter problem of having to constantly rerun everything
+
+
+## Fly Dashboard
+
+1. To open the fly dashboard, type `uv run marimo edit`
