@@ -34,9 +34,9 @@
 
 3. Open up a Jupyter file. Jupyter works from cells, which are chunks of code that you can run individually. They all store their variables in the environment's local memory.
 
-4. In the top right, you should have the option to select a kernel. Select fly-syntax-nlp as your kernel.
+4. In the top right, you should have the option to select a kernel. Click Python environments, and select fly-syntax-nlp as your kernel.
 
-5. To test that everything works. Run the imports at the top of the Jupyter notebook by clicking on the chunk and hitting `cmd + enter`.
+5. To test that everything works. Run the imports at the top of the Jupyter notebook by clicking on the play button.
 
 
 Congratulations, you are ready to analyze fly data!
