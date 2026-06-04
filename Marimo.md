@@ -8,4 +8,4 @@ If you're interested in adding new Marimo tools to this repository, check out fl
 
 ## Fly Dashboard
 
-1. To open the fly dashboard, type `uv run marimo edit`
+1. To open the fly dashboard, type `uv run marimo edit fly_dashboard.py`
