@@ -9,7 +9,7 @@
 
 ## How?
 
-1. Create a MarkovChain object by importing (`import MarkovChain from MarkovChain`) and instantiating the MarkovChain object as in this example:
+1. Create a MarkovChain object by importing (`from MarkovChain import MarkovChain`) and instantiating the MarkovChain object as in this example:
 
 ```
 t1_chain = MarkovChain(filepath, name="Treatment 1")
