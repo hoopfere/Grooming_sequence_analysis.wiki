@@ -1,7 +1,7 @@
-MarkovChain — Detailed Documentation
+MarkovChain
 ===================================
 
-This page documents the MarkovChain class and related helpers in MarkovChain.py. It's intended for the project Wiki and for users who need a deeper understanding of the API, data expectations, internals, and troubleshooting.
+This page documents the MarkovChain class and related helpers in MarkovChain.py. It's intended for for users who need a deeper understanding of the API, data expectations, internals, and troubleshooting.
 
 Table of contents
 - Overview
